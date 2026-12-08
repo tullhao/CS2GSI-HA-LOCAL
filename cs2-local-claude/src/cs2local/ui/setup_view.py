@@ -86,7 +86,7 @@ class StepRow(QWidget):
         self.icon.hide()
         self.ring.show()
         self.ring.set_fraction(fraction)
-        self.text.setText(f"{int(round(fraction * 100))} %  ·  {text}")
+        self.text.setText(f"{int(round(fraction * 100))} %  ·  {tr(text)}")
         self.bar.set_state(self.index, "busy")
 
     def set(self, state: str, text: str) -> None:

@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 APP_NAME = "CS2 Local Claude"
-VERSION = "2.0.0"
+VERSION = "2.1.0"
 
 log = logging.getLogger(__name__)
 

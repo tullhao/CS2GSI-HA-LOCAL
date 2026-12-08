@@ -391,7 +391,8 @@ class MainWindow(QMainWindow):
             self.card_driver.set("warn", msg)
         else:
             self.card_driver.set("error", msg)
-            QMessageBox.warning(self, config.APP_NAME, f"{msg}\n\nDas Tool läuft ohne RGB-Arbeitsspeicher weiter.")
+            QMessageBox.warning(self, config.APP_NAME,
+                                f"{msg}\n\n" + tr("Das Tool läuft ohne RGB-Arbeitsspeicher weiter."))
         if self._pawnio_force:
             self._restart_rgb()
         else:

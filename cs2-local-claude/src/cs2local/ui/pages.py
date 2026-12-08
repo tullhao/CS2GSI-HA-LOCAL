@@ -347,7 +347,7 @@ class DevicesPage(QWidget):
         self.empty.hide()
         self.grid.hide()
         self.scan_ring.set_fraction(fraction)
-        self.scan_stage.setText(f"{int(round(fraction * 100))} %  ·  {stage}")
+        self.scan_stage.setText(f"{int(round(fraction * 100))} %  ·  {tr(stage)}")
         self.summary.setText(tr("Suche RGB-Geräte …"))
 
     def populate(self, zones: list) -> None:

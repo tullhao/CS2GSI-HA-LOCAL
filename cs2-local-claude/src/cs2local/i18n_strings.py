@@ -27,6 +27,9 @@ _T: dict[str, tuple[str, str]] = {
     "PawnIO-Setup meldet Fehlercode {v0}.": ("PawnIO setup reported error code {v0}.", "O instalador do PawnIO retornou o código de erro {v0}."),
     "Das PawnIO-Setup fehlt in diesem Build.": ("The PawnIO setup is missing from this build.", "O instalador do PawnIO não está incluído nesta versão."),
     "PawnIO wurde installiert.": ("PawnIO was installed.", "O PawnIO foi instalado."),
+    "Das Tool läuft ohne RGB-Arbeitsspeicher weiter.": (
+        "The tool keeps running without RGB RAM.",
+        "A ferramenta continua funcionando sem a memória RAM RGB."),
     "PawnIO wurde installiert. Windows braucht einen Neustart, bis der Arbeitsspeicher erkannt wird.": (
         "PawnIO was installed. Windows needs a restart before the RAM is detected.",
         "O PawnIO foi instalado. O Windows precisa reiniciar para que a memória RAM seja detectada."),
@@ -549,6 +552,7 @@ _T: dict[str, tuple[str, str]] = {
     "Tastenfeld": ("Keypad", "Teclado auxiliar"),
     "Laptop": ("Laptop", "Notebook"),
     "Monitor": ("Monitor", "Monitor"),
+    "Gerät": ("Device", "Dispositivo"),
 }
 
 TRANSLATIONS: dict[str, dict[str, str]] = {

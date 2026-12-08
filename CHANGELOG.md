@@ -1,4 +1,11 @@
 # Changelog
+## 2.1.0 – Multi-language
+- the app is now in **English by default**
+- on first start it asks for a language: **English**, **Português (Brasil)** and **Deutsch**
+- the language can be changed any time in ⚙ Settings (takes effect after a restart)
+- every screen is fully translated: setup, devices, effects, live view, all 22 situation names and descriptions, device types, dialogs and error messages
+- fix: device-scan progress labels and the "device" fallback type now follow the chosen language too
+
 ## 2.0.0 – CS2 Local Claude
 - neue lokale Version im Ordner `cs2-local-claude/`, komplett neu gebaut mit Claude
 - eine einzige EXE (`CS2LocalClaude.exe`) mit Adminabfrage per Doppelklick, nichts zu installieren
