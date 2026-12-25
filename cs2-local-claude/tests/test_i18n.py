@@ -49,6 +49,7 @@ def collect_keys() -> list:
     for _marker, _value, label in RGBEngine._PHASES:  # noqa: SLF001
         add(label)
     add("Suche läuft")
+    add("Gerät")  # Rückfall-Gerätetyp aus DEVICE_TYPES.get(..., "Gerät") in sdk_client
     return keys
 
 
